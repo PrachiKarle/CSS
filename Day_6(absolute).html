@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .Abs_box_1 {
+            height: 300px;
+            width: 300px;
+            background-color: rgb(255, 0, 85);
+            float: left;
+        }
+
+        .Abs_box_2 {
+            height: 300px;
+            width: 300px;
+            background-color: aqua;
+            float: left;
+
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+        }
+
+        .child {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: rgb(3, 3, 23);
+            position: absolute;
+            left: 60px;
+            top: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="Abs_box_1"></div>
+
+    <div class="Abs_box_2">
+        <div class="child">
+
+        </div>
+    </div>
+</body>
+
+</html>

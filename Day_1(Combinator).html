@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color:red;
+        }
+        div p{
+            color:blue;
+        }
+        div>p{
+            color:red;                                                      
+        }
+        div ~p{
+            color:chartreuse;
+        }
+        div +p{
+            color:red;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, possimus.
+         <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Numquam voluptas voluptatem qui labore molestiae
+         </p>
+        </p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, possimus.</p>
+        <p>
+            Lorem ipsum dolorp
+        sit amet consectetur adipisicing elit.
+            Architecto, possimus.
+        </p>
+        <h1>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse, earum?</h1>
+    </div>
+
+    <p>Siblings 1 dolor sit amet consectetur adipisicing elit. Possimus, velit?</p>
+    <p>Siblings 2 dolor sit amet consectetur adipisicing elit. Possimus, velit?</p>
+    <p>Siblings 3 dolor sit amet consectetur adipisicing elit. Possimus, velit?</p>
+    <p>Siblings 4 dolor sit amet consectetur adipisicing elit. Possimus, velit?</p>
+    <p>Siblings 5 dolor sit amet consectetur adipisicing elit. Possimus, velit?</p>
+</body>
+
+</html>

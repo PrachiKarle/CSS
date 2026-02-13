@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #Box {
+            height: 400px;
+            width: 400px;
+            border: solid orange 3px;
+            margin: 50px auto;
+
+            overflow: hidden;
+            overflow: scroll;
+            overflow-x: hidden;
+            overflow-y: hidden;
+
+            overflow: auto;
+        }
+
+        .img_box {
+            height: 300px;
+            width: 350px;
+            border: solid orange 3px;
+            overflow: hidden;
+        }
+
+        .img_box img {
+            height: 100%;
+            width: 100%;
+            transition: all 0.3s ease-in;
+        }
+
+        .img_box img:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="Box">
+
+        <pre>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur reiciendis magnam itaque ipsa eligendi corrupti distinctio, nostrum alias eius? Necessitatibus.</pre>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis repudiandae vitae rerum alias amet perferendis
+            minus, quod assumenda ex deleniti enim, voluptatem ab nesciunt? Ab nesciunt delectus, consectetur officiis
+            at sit eos, nam omnis commodi, magni fuga officia itaque vitae quae. Suscipit dolores facilis laborum sint
+            maxime possimus tempora eaque? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia eaque
+            quidem vero animi accusantium impedit omnis optio nihil cumque et ipsum voluptatum aperiam perspiciatis iste
+            sed adipisci provident sequi neque, veniam veritatis nam expedita saepe. Quaerat asperiores cum maiores
+            fugit numquam excepturi, natus beatae? Hic voluptas blanditiis, possimus expedita repellendus voluptate
+            nihil dolore quas beatae voluptatem sed eius voluptatum a doloremque corrupti cum in vitae fuga dicta
+            doloribus? Repellat quibusdam consequuntur recusandae provident dolore nihil iure doloremque nostrum ut
+            beatae facere mollitia labore, voluptatum et officiis optio, quaerat unde in dolorum! Non, facilis aperiam?
+            Iusto omnis quo dolorum nisi cum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur
+            veniam hic voluptates, culpa eveniet consequatur optio earum ad asperiores tempora ea doloremque debitis.
+        </p>
+    </div>
+
+
+    <hr>
+
+    <div class="img_box">
+        <img src="../media/img1.jpg" alt="">
+    </div>
+    <div class="img_box">
+        <img src="../media/img2.jpg" alt="">
+    </div>
+</body>
+
+</html>

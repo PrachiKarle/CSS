@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      @media screen And (max-width: 767px) {
+        .media_box {
+          height: 100%;
+        }
+        .c1 {
+          width: 100% ;
+        }
+      }
+
+      @media screen And (min-width: 768px) {
+        .media_box {
+          height: 100%;
+          display: flex;
+        }
+        .c1 {
+          width: 50%;
+        }
+      }
+
+      @media screen And (min-width: 927px) {
+        .media_box {
+          height: 300px;
+          width: 50%;
+          float: left;
+          display: flex;
+        }
+        .c1 {
+          width: 50%;
+        }
+      }
+
+      /* @media screen And (min-width: 1200px) {
+        .media_box {
+          background-color: brown;
+        } */
+      /* } */
+    </style>
+  </head>
+
+  <body>
+    <div class="media_box" style="background-color: orange">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse eius quis
+      soluta saepe dolore eos nobis asperiores deleniti quaerat, corporis vero
+      neque molestias magnam doloremque repellat, nulla exercitationem iusto
+      hic? Quo animi, provident eligendi quod reiciendis accusamus molestiae
+      quae porro magnam nihil illum dolores ipsam excepturi eaque et
+      perspiciatis consectetur expedita hic? Excepturi delectus sed rerum nisi.
+      Doloremque, quidem aliquid! Explicabo minus alias qui mollitia enim
+      commodi praesentium nesciunt repudiandae maiores cum impedit vero facere
+      ad, libero similique expedita tenetur nostrum voluptatibus inventore
+      adipisci quod officia quae! Ab, fugiat maiores. Saepe, sed! Sit minima
+      assumenda adipisci veniam tenetur corrupti nostrum sapiente dolorem,
+      aliquid pariatur reiciendis minus similique, fugiat at iste porro sint?
+      Quisquam nostrum deleniti laborum magnam. Eveniet, porro nulla.
+    </div>
+    <div class="media_box">
+      <div class="c1" style="background-color: yellow">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse eius quis
+        soluta saepe dolore eos nobis asperiores deleniti quaerat, corporis vero
+        neque molestias magnam doloremque repellat, nulla exercitationem iusto
+        hic? Quo animi, provident eligendi quod reiciendis accusamus molestiae
+        quae porro magnam nihil illum dolores ipsam excepturi eaque et
+        perspiciatis consectetur expedita hic? Excepturi delectus sed rerum
+        nisi.
+      </div>
+      <div class="c1" style="background-color: aqua">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Esse eius quis
+        soluta saepe dolore eos nobis asperiores deleniti quaerat, corporis vero
+        neque molestias magnam doloremque repellat, nulla exercitationem iusto
+        hic? Quo animi, provident eligendi quod reiciendis accusamus molestiae
+        quae porro magnam nihil illum dolores ipsam excepturi eaque et
+        perspiciatis consectetur expedita hic? Excepturi delectus sed rerum
+        nisi.
+      </div>
+    </div>
+  </body>
+</html>

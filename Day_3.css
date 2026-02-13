@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.box_1 {
+  height: 450px;
+  width: 450px;
+  border: groove 15px rgb(222, 243, 28);
+  border-radius: 0px 50px 0px 50px;
+  margin: 100px auto;
+
+  /* color name */
+  background-color: chocolate;
+
+  /* hex code */
+  background-color: #000000;
+  background-color: #0000ff;
+  background-color: #00ff00;
+  background-color: #ff6b6b;
+  background-color: #00ffff;
+
+  /* rgb */
+  background-color: rgb(0, 0, 0);
+  background-color: rgb(0, 255, 0);
+  background-color: rgb(255, 255, 255);
+  background-color: rgb(150, 143, 180);
+
+  /* rgba */
+  background-color: rgba(255, 0, 0, 1);
+  background-color: rgba(255, 0, 0, 0.1);
+  background-color: rgba(255, 0, 0, 0.7);
+  background-color: rgba(255, 0, 0, 0.9);
+
+  /* hsl */
+  background-color: hsl(360, 50%, 50%);
+  background-color: hsl(360, 80%, 50%);
+  background-color: hsl(360, 10%, 50%);
+  background-color: hsl(360, 10%, 100%);
+  background-color: hsl(360, 10%, 0%);
+
+  /* hsla */
+  background-color: hsla(220, 80%, 50%, 0.8);
+
+  background-color: #131921;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: tomato;
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            justify-content: flex-end;
+            justify-content: flex-start;
+            justify-content: space-around;
+            justify-content: space-between;
+            justify-content: space-evenly;
+            justify-content: center;
+            justify-content: space-around;
+
+            align-items: center;
+            align-items: flex-start;
+            align-items: flex-end;
+            align-items: baseline;
+            align-items: center;
+
+             /* flex-direction: column; */
+            /* flex-direction: column-reverse;  */
+              /* flex-direction: row-reverse; */
+
+            flex-wrap: wrap;
+            /* flex-wrap: nowrap;
+            flex-wrap: wrap-reverse;*/
+
+            flex-flow: row-reverse wrap; 
+        }
+
+        .flex_box1 {
+            height: 150px;
+            width: 150px;
+            background-color: aqua;
+        }
+
+        .flex_box2 {
+            height: 150px;
+            width: 150px;
+            background-color: rgb(246, 219, 11);
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            order: 1;
+            /* flex-grow: 1; */
+        }
+
+        .flex_box3 {
+            height: 150px;
+            width: 150px;
+            background-color: rgb(246, 11, 183);
+
+        }
+
+        .flex_box4 {
+            height: 150px;
+            width: 150px;
+            background-color: rgb(136, 3, 3);
+            /* flex-grow: 1; */
+            /* order: 1; */
+        }
+
+        .flex_box5 {
+            height: 150px;
+            width: 150px;
+            background-color: rgb(16, 179, 16);
+            /* flex-shrink: 3; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="flex_box1">1</div>
+        <div class="flex_box2">2</div>
+        <div class="flex_box3">3</div>
+        <div class="flex_box4">4</div>
+        <div class="flex_box5">5</div>
+    </div>
+</body>
+
+</html>
