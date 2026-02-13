@@ -1,0 +1,350 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* background image */
+.background_img {
+  height: 100vh;
+  width: 100%;
+}
+.background_img img {
+  height: 100%;
+  width: 100%;
+}
+
+/* main content */
+.container {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+
+@media screen And (max-width: 727px) {
+  .background_img {
+    height: 110vh;
+  }
+  /* navbar */
+  .navbar {
+    height: 50vh;
+    width: 30%;
+    padding-top: 2%;
+    background-color: transparent;
+    padding-left: 2%;
+  }
+  .logo {
+    color: rgba(235, 138, 3);
+    font-size: 20px;
+    height: 5%;
+    width: 100%;
+    margin-bottom: 10%;
+    margin-top: 5%;
+  }
+  .content {
+    height: 50%;
+    width: 100%;
+    padding-top: 5%;
+  }
+  .content a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 15%;
+    margin-top: 10%;
+  }
+  .search_bar {
+    display: flex;
+    height: 5%;
+    width: 50%;
+    margin-top: 1%;
+    margin-right: 3%;
+    position: absolute;
+    top: 13px;
+    right: 2px;
+  }
+  .search {
+    border: 2px solid rgba(235, 138, 3);
+    text-align: center;
+    height: 100%;
+    width: 70%;
+  }
+  .btn-search {
+    border: 2px solid rgba(235, 138, 3);
+    background-color: rgba(235, 138, 3);
+    height: 100%;
+    width: 30%;
+  }
+
+  /* info div */
+  .info {
+    height: 200px;
+    width: 60%;
+    margin: 2%;
+    position: absolute;
+    top: 10%;
+    right: 1%;
+  }
+  .heading_info {
+    font-size: 15px;
+    color: white;
+    margin-bottom: 3%;
+  }
+  .info p {
+    color: white;
+  }
+  .info button {
+    background-color: rgba(235, 138, 3);
+    border: 2px solid rgba(235, 138, 3);
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 3px 3px 2px 0px white;
+    width: 200px;
+    height: 25px;
+    margin-top: 2%;
+    border-radius: 5px;
+  }
+  .head_info {
+    display: none;
+  }
+  /* login div */
+  .login {
+    height: 300px;
+    width: 60%;
+    margin: 15% 20% 5% 20%;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding-top: 2%;
+  }
+  .login_box {
+    height: 20px;
+    width: 50%;
+    background-color: white;
+    text-align: center;
+    font-size: 12px;
+    color: rgba(235, 138, 3);
+    padding-top: 3px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-left: 25%;
+  }
+  .input_b {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(235, 138, 3);
+    height: 30px;
+    width: 60%;
+    margin: 8% 20% 0 20%;
+  }
+  .btn-login {
+    height: 20px;
+    width: 50%;
+    margin: 4% 25% 4% 25%;
+    background-color: rgba(235, 138, 3);
+    border: 2px solid rgba(235, 138, 3);
+    box-shadow: 2px 2px 2px 0px white;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .login p {
+    font-size: 12px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+  }
+  .login p a {
+    color: rgba(235, 138, 3);
+    text-decoration: none;
+  }
+  .login h5 {
+    text-align: center;
+    color: white;
+    margin-top: 5%;
+  }
+  .icon {
+    height: 50px;
+    width: 50%;
+    margin: 5% 25% 0 25%;
+    color: white;
+    text-align: center;
+  }
+  .icon h5 {
+    margin-bottom: 10px;
+  }
+}
+@media screen And (min-width: 727px) {
+  /* navbar */
+  .navbar {
+    height: 40px;
+    width: 95%;
+    margin: 2%;
+    margin-left: 3%;
+    display: flex;
+    align-items: center;
+  }
+  .navbar1 {
+    display: none;
+  }
+  .content_div {
+    display: none;
+  }
+  .heading_info {
+    display: none;
+  }
+  /* logo */
+  .logo {
+    height: 100%;
+    width: 10%;
+    color: rgba(235, 138, 3);
+    font-size: 20px;
+    text-align: center;
+    padding-top: 5px;
+    margin-right: 10%;
+  }
+  /* content */
+  .content {
+    height: 100%;
+    width: 55%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  /* content a  */
+  .content a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  /* search bar */
+  .search_bar {
+    display: flex;
+    height: 30px;
+    width: 20%;
+    margin-left: 2%;
+  }
+  .search {
+    border: 3px solid rgba(235, 138, 3);
+    height: 100%;
+    width: 75%;
+    text-align: center;
+    font-size: 10px;
+  }
+  .btn-search {
+    background-color: rgba(235, 138, 3);
+    border: 3px solid rgba(235, 138, 3);
+    height: 100%;
+    width: 30%;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+  }
+  /* content */
+  .info {
+    height: 320px;
+    width: 40%;
+    float: left;
+    margin: 1.5%;
+    margin-top: 2.5%;
+    padding-left: 20px;
+  }
+  .t1 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 1%;
+  }
+  .t2 {
+    color: rgba(235, 138, 3);
+    font-size: 40px;
+    margin-bottom: 1%;
+  }
+  .info p {
+    color: white;
+  }
+  .info button {
+    background-color: rgba(235, 138, 3);
+    border: 2px solid rgba(235, 138, 3);
+    font-size: 10px;
+    font-weight: bold;
+    box-shadow: 3px 3px 2px 0px white;
+    width: 150px;
+    height: 25px;
+    margin-top: 2%;
+    border-radius: 5px;
+  }
+
+  /* login form */
+  .login {
+    float: left;
+    height: 340px;
+    width: 35%;
+    margin-left: 15%;
+    margin-top: 1.5%;
+    background-color: rgb(0, 0, 0, 0.5);
+    box-shadow: 2px -2px 2px 2px white;
+    /* text-align: center; */
+  }
+  .login_box {
+    height: 20px;
+    width: 50%;
+    background-color: white;
+    text-align: center;
+    font-size: 12px;
+    color: rgba(235, 138, 3);
+    padding-top: 3px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 4% 25% 0 25%;
+  }
+  .input_b {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(235, 138, 3);
+    height: 30px;
+    width: 60%;
+    margin: 8% 20% 0 20%;
+  }
+  .btn-login {
+    height: 20px;
+    width: 50%;
+    margin: 4% 25% 4% 25%;
+    background-color: rgba(235, 138, 3);
+    border: 2px solid rgba(235, 138, 3);
+    box-shadow: 2px 2px 2px 0px white;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .login p {
+    font-size: 12px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+  }
+  .login p a {
+    color: rgba(235, 138, 3);
+    text-decoration: none;
+  }
+  .login h5 {
+    text-align: center;
+    color: white;
+    margin-top: 5%;
+  }
+  .icon {
+    height: 50px;
+    width: 50%;
+    margin: 7% 25% 0 25%;
+    color: white;
+    text-align: center;
+  }
+  .icon h5 {
+    margin-bottom: 10px;
+  }
+}

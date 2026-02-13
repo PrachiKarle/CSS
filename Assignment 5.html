@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .background_img {
+            height: 100vh;
+            width: 100%;
+            font-family: 'Arial';
+        }
+
+        .background_img img {
+            height: 99.2%;
+            width: 100%;
+        }
+
+        .front {
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            height: 100%;
+            width: 100%;
+            background-color: rgb(0, 0, 0, 0.6)
+        }
+
+        .navbar {
+            height: 40px;
+            width: 95%;
+            margin: 40px 20px;
+            display: flex;
+        }
+
+        .logo_name {
+            height: 100%;
+            width: 25%;
+            margin-right: 30px;
+        }
+
+        .logo_name h2 {
+            color: white;
+        }
+
+        .list {
+            display: flex;
+            width: 60%;
+            height: 100%;
+        }
+
+        .list a {
+
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            margin-top: 10px;
+            font-weight: bold;
+            margin-right: 35px;
+
+        }
+
+        .icon {
+            width: 10%;
+            height: 100%;
+            margin-left: 50px;
+        }
+
+        .icon i {
+            color: white;
+            margin-top: 10px;
+            margin-right: 20px;
+        }
+
+        .info {
+            height: 200px;
+            width: 500px;
+            margin: 100px auto;
+
+        }
+
+        .info h1 {
+            color: white;
+            font-size: 60px;
+
+        }
+
+        .info p {
+            color: white;
+            text-align: center;
+            font-size: 15px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .info button {
+            height: 45px;
+            width: 150px;
+            text-align: center;
+            font-weight: bold;
+            margin: 20px;
+            margin-left: 180px;
+            font-size: 12px;
+        }
+
+        .fixed_box {
+            height: 120px;
+            width: 30px;
+            background-color: white;
+            position: fixed;
+            right: 0px;
+            bottom: 110px;
+            border-radius: 10px;
+            padding: 5px;
+        }
+
+        .fixed_box i {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background_img">
+        <img src="../media/image1.avif" alt="">
+        <div class="front">
+            <nav class="navbar">
+                <div class="logo_name">
+                    <h2>T R I - O</h2>
+                </div>
+                <div class="list">
+
+                    <a href="">HOME <i class="fa-solid fa-caret-down"></i></a>
+                    <a href="">PAGES <i class="fa-solid fa-caret-down"></i></a>
+                    <a href="">SHOP <i class="fa-solid fa-caret-down"></i></a>
+                    <a href="">BLOGS <i class="fa-solid fa-caret-down"></i></a>
+                    <a href="">PORTFOLIS <i class="fa-solid fa-caret-down"></i></a>
+                    <a href="">ELEMENTS <i class="fa-solid fa-caret-down"></i></a>
+
+                </div>
+                <div class="icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </nav>
+            <div class="info">
+                <h1>TRENDY DESIGN</h1>
+                <p>Tri-O is a powerful, responsive and trendy multipurpose bootstrap template. Bring your website
+                    to a new level with Tri-O.</p>
+                <button>DISCOVER MORE</button>
+            </div>
+            <div class="fixed_box">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
